@@ -13,6 +13,8 @@
 
 ### [⬇️ Descargar StudySmart para Windows](https://github.com/OpTicXit/StudySmart/releases/latest)
 
+📱 **¿En el celular?** [StudySmart para Android](https://github.com/OpTicXit/StudySmart-Mobile): la misma calculadora y el mismo modelo, 100 % sin internet. Google Play: próximamente.
+
 <img src="docs/captura.png" width="900" alt="Pantalla principal de StudySmart">
 
 </div>
@@ -73,6 +75,16 @@ StudySmart nació como proyecto de **Minería de Datos** y sigue la ruta dato �
 
 > ⚠️ El modelo se entrenó con **datos simulados** porque aún no hay registros reales suficientes. Úsalo como apoyo, no como veredicto.
 > El análisis completo está en [`reports/informe.md`](reports/informe.md) y en los cuadernos de [`notebooks/`](notebooks).
+
+## Versión móvil (Android)
+
+[**StudySmart Mobile**](https://github.com/OpTicXit/StudySmart-Mobile) lleva StudySmart al teléfono, sin internet ni cuentas:
+
+- La misma calculadora de nota necesaria (escalas 0–5, 0–10, 0–20, 0–100 y letras, con seguimientos y componentes).
+- El mismo modelo de riesgo de este repositorio, exportado desde `models/modelo_riesgo.joblib` y ejecutado en Dart. Sus pruebas comparan las predicciones con las de Python.
+- Mis materias ordenadas por riesgo y las mismas recomendaciones que `src/recomendar.py`.
+
+Disponible próximamente en Google Play.
 
 ## Para desarrolladores
 
