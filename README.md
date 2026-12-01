@@ -73,6 +73,18 @@ StudySmart nació como proyecto de **Minería de Datos** y sigue la ruta dato �
 - **Patrones:** perfiles de estudio con **K-Means** y predicción del riesgo con **Random Forest** (PR-AUC 0,675 y *recall* 0,81 en estudiantes no vistos).
 - **Decisión:** priorizar asignaturas y recomendar cómo estudiar.
 
+```mermaid
+flowchart LR
+  D[("Datos<br/>notas, asistencia,<br/>hábitos")] --> F["features.py<br/>imputación + one-hot"]
+  F --> K["K-Means<br/>perfil de estudio"]
+  F --> R["Random Forest × 3 etapas<br/>riesgo · nota final · siguiente corte"]
+  K --> R
+  C["calificacion.py<br/>escalas 0-5 … letras"] --> F
+  R --> REC["recomendar.py<br/>prioridad + consejos"]
+  REC --> APP["app.py (Streamlit)<br/>escritorio"]
+  R -. exportado a Dart .-> M["StudySmart Mobile<br/>(Android, offline)"]
+```
+
 > ⚠️ El modelo se entrenó con **datos simulados** porque aún no hay registros reales suficientes. Úsalo como apoyo, no como veredicto.
 > El análisis completo está en [`reports/informe.md`](reports/informe.md) y en los cuadernos de [`notebooks/`](notebooks).
 
